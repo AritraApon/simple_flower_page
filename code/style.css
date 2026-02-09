@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+
+body {
+   font-family: "Lato", sans-serif;
+}
+
+/* * common css  */
+.btn {
+   border-style: none;
+   padding: 20px 43px;
+   background-color: #E55473;
+   color: #FFFFFF;
+   border-radius: 8px;
+   font-size: 1.25rem;
+   font-weight: 700;
+}
+
+.display_flex {
+   display: flex;
+}
+
+
+/* ! head section css  */
+/* header{
+    max-width: 1600px;
+     background-color: #f5dadf91;
+     margin: 0 auto;
+} */
+.head_main_div {
+   max-width: 1920px;
+   margin: 0 auto;
+   background-color: #f5dadf91;
+   justify-content: center;
+   align-items: center;
+   gap: 97px;
+
+}
+
+.head_main_text_btn {
+
+   margin-left: 10rem;
+}
+
+.head_heading_text {
+   font-size: 4.5rem;
+   font-weight: 900;
+   font-family: "Lato", sans-serif;
+}
+
+.head_pargrap_text {
+   font-size: 1.125rem;
+   font-weight: 400;
+   color: #272727;
+   font-family: "Lato", sans-serif;
+}
+
+.head_main_pic img {
+   width: 100%;
+}
+
+/* ?------------------------------------------------------------------ */
+
+
+.Featured_Flowers {
+   max-width: 1920px;
+   margin: 0 auto;
+}
+
+.head_text_featured {
+   text-align: center;
+   margin-top: 130px;
+}
+
+.heading2_featured,
+.hot_deal_head_heading_text,
+.instragram_heading2_featured {}
+
+.pragraph_featured,
+.hot_deal_pargrap_text,
+.instragram_pragraph_featured {
+   font-size: 1.125rem;
+   font-weight: 400;
+   color: #272727;
+   font-family: "Lato", sans-serif;
+}
+
+.featured_card_container {
+   justify-content: center;
+   align-items: center;
+   gap: 20px;
+}
+
+.featured_cad {
+   margin-top: 48px;
+}
+
+.fetured_card_img {
+   width: 464px;
+   height: 538px;
+   background-color: rgb(242, 223, 233);
+   margin: 0 auto;
+   border: 1px solid rgb(244, 243, 243);
+   border-top-left-radius: 50%;
+   border-top-right-radius: 50%;
+   position: relative;
+
+}
+
+.fetured_card_img img {
+   width: 100%;
+   position: absolute;
+   bottom: 0;
+   left: 50%;
+   transform: translateX(-50%);
+   max-width: 80%;
+}
+
+.featured_cad h3 {
+   text-align: center;
+
+}
+
+/* ?------------------------------------------------------------------ */
+
+
+
+.dilavarySuport {
+   max-width: 1920px;
+   /* background-color: #8f1212; */
+   margin: 0 auto;
+   margin-top: 130px;
+}
+
+.dilavary_click_container {
+   max-width: 1440px;
+   margin: 0 auto;
+   background-color: #f4f4f4;
+   justify-content: center;
+   align-items: center;
+   padding: 86px 0px;
+   gap: 100px;
+}
+
+.support_card {
+   text-align: center;
+}
+
+/* .support_card img {
+   width: 100%;
+} */
+.support_card p {
+   font-size: 1.125rem;
+   font-weight: 400;
+   color: #272727;
+   font-family: "Lato", sans-serif;
+}
+
+.hot_deal_main_div {
+   background-color: #f5dadf91;
+   margin-top: 130px;
+   justify-content: center;
+   align-items: center;
+   padding: 90px 0px;
+   gap: 186px;
+}
+
+.hot_deal_main_text_btn {
+   text-align: center;
+}
+
+.hot_deal_head_heading_text span {
+   color: #E55473;
+}
+
+/* ?------------------------------------------------------------------ */
+
+.intragram_Flowers {
+   margin-top: 130px;
+}
+
+.instragram_head_text_featured {
+   text-align: center;
+}
+
+.instragram_featured_card_container {
+   max-width: 1440px;
+   margin: 0 auto;
+   margin-top: 60px;
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   justify-content: center;
+   align-items: center;
+   gap: 20px
+}
+
+.instragram_fetured_card_img img {
+   width: 100%;
+}
+
+/* ?------------------------------------------------------------------ */
+.Deal_search {
+   max-width: 1920px;
+   /* background-color: #8f1212; */
+   margin: 0 auto;
+   margin-top: 130px;
+}
+
+.Deal_search_box {
+   max-width: 1440px;
+   margin: 0 auto;
+   max-height: 449px;
+   background-image: url("../Flower Asset/Rectangle 9.png");
+   background-repeat: no-repeat;
+   padding-top: 40px;
+   padding-bottom: 40px;
+
+
+}
+
+.Deal_search_box {
+   text-align: center;
+   padding-top: 120px
+}
+
+.em {
+   width: 700px;
+   height: 64px;
+   margin-right: 20px;
+   border: 1px solid rgb(255, 255, 255);
+   box-shadow: 2px 2px 2px 2px rgba(246, 236, 236, 0.63);
+}
+
+input::placeholder {
+   color: gray;
+   font-size: 14px;
+   text-align: start;
+   padding-left: 30px;
+   opacity: 0.8;
+}
+
+form {
+   margin-top: 48px;
+   padding-bottom: 167px;
+}
+
+/* ?------------------------------------------------------------------ */
+footer {
+   margin-top: 130px;
+   background-color: #111010;
+}
+
+.foot_text {
+   text-align: center;
+   color: white;
+   padding: 80px 0px;
+}
+
+.foot_text h3 {
+   font-size: 2.5rem;
+   font-weight: 900;
+   font-family: "Lato", sans-serif;
+
+}
+
+.foot_text h3 span {
+   color: #E55473;
+}
+
+.foot_text p {
+   font-size: 1.125rem;
+   font-weight: 400;
+   color: #cfc4c4;
+   font-family: "Lato", sans-serif;
+}
+
+
+
+
+
+
+/* !------------------------------------------------------------------ */
+/* todo------------------------------------------------------------------ */
+/* ?------------------------------------------------------------------ */
+/* display size < 576px  */
+@media screen and (max-width: 776px) {
+   .head_main_div {
+      flex-direction: column;
+   }
+
+   .head_main_text_btn {
+      text-align: center;
+      margin-left: 0rem;
+      margin-bottom: 20px;
+   }
+
+   .head_heading_text {
+      font-size: 2.5rem;
+      text-align: center;
+      font-weight: 900;
+   }
+
+   /* ?------------------------------------------------------------------ */
+   .heading2_featured,
+   .hot_deal_head_heading_text {
+      font-size: 1.5rem;
+      text-align: center;
+
+
+   }
+
+   .pragraph_featured {
+      font-size: 1rem;
+      text-align: center;
+      margin: 10px;
+   }
+
+   .featured_card_container,
+   .dilavary_click_container,
+   .hot_deal_main_div {
+      flex-direction: column;
+
+   }
+
+   /* ?------------------------------------------------------------------ */
+
+   .instragram_featured_card_container {
+      grid-template-columns: repeat(1, 1fr);
+      margin: 0 auto;
+
+   }
+
+   /* ?------------------------------------------------------------------ */
+   .em {
+      width: 80%;
+      height: 64px;
+      margin-bottom: 20px;
+   }
+
+   .Deal_search_box {
+
+      background-image: url("../Flower Asset/Rectangle 9.png");
+      background-repeat: no-repeat;
+      background-size: cover;
+
+   }
+
+
+
+
+}
