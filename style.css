@@ -197,6 +197,12 @@ body {
    font-family: "Lato", sans-serif;
 }
 
+
+#hot_deal {
+   max-width: 1920px;
+   margin: 0 auto;
+}
+
 .hot_deal_main_div {
    background-color: #f5dadf91;
    margin-top: 130px;
@@ -287,6 +293,8 @@ form {
 
 /* ?------------------------------------------------------------------ */
 footer {
+   max-width: 1920px;
+   margin: 0 auto;
    margin-top: 130px;
    background-color: #111010;
 }
