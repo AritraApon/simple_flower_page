@@ -5,6 +5,47 @@ body {
    font-family: "Lato", sans-serif;
 }
 
+.cursor {
+   position: relative;
+   margin: 0 auto;
+   border-right: 2px solid rgba(255, 255, 255, .75);
+   white-space: nowrap;
+   overflow: hidden;
+
+}
+
+.typewriter-animation {
+   animation:
+      typewriter 5s steps(50) 1s 1 normal both,
+      blinkingCursor 500ms steps(50) infinite normal;
+}
+
+@keyframes typewriter {
+   from {
+      width: 0;
+   }
+
+   to {
+      width: 100%;
+   }
+}
+
+@keyframes blinkingCursor {
+   from {
+      border-right-color: rgba(255, 255, 255, .75);
+   }
+
+   to {
+      border-right-color: transparent;
+   }
+}
+
+
+
+
+
+
+
 /* * common css  */
 .btn {
    border-style: none;
@@ -210,7 +251,7 @@ body {
    max-width: 1440px;
    margin: 0 auto;
    max-height: 449px;
-   background-image: url("../Flower Asset/Rectangle 9.png");
+   background-image: url("./Flower Asset/Rectangle 9.png");
    background-repeat: no-repeat;
    padding-top: 40px;
    padding-bottom: 40px;
@@ -339,7 +380,7 @@ footer {
 
    .Deal_search_box {
 
-      background-image: url("../Flower Asset/Rectangle 9.png");
+      background-image: url("./Flower Asset/Rectangle 9.png");
       background-repeat: no-repeat;
       background-size: cover;
 
